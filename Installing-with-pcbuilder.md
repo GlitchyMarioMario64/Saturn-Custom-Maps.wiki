@@ -1,0 +1,1 @@
+I don't use pcbuilder. But someone has figured out how to do it and made a quick [video](https://www.youtube.com/watch?v=wJRU3e3VI-U) on it. Thank TheShortSonic64 pcbuilder users!

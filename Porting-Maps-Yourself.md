@@ -36,6 +36,16 @@ To add objects like Doors and Trees, we are gonna have to do some coding.
 
 You can edit the level names so you don't have to memorize which level overwrites what map. This will also require some coding!
 
+In Visual Studio Code, navigate to **src/saturn/saturn.cpp** and open it. At the end of the file, there will be level names that we can edit! Change the "Level" name to whatever you want to call it and save it.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/a246b49c-372d-4ce0-9fb4-9d8f6b6bf95a)
+
+Afterwords, you just need to compile it and the names should be changed!
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/3f803ddd-b186-40df-aabe-ebbc70633309)
+
 ### Porting Project64 Maps
 
-Basically what you want to do is just rip the map with VRML. Although VRML rips them in a way that...make them work like _Glowshire_
+The original way I would get these maps into Saturn was by ripping them with VRML. But VRML rips models in a way that makes the collision crappy.
+But now I have discovered a new way to rip maps! It is Quad64 but when you select a level, it creates dump folders and in the "**Dump_AreaModel**" Folder there will be a .dae file which is the model of the level.
+[Here](https://drive.google.com/file/d/15dPBdiwoHaXvpPz9A-fkmvpPHdMnih5h/view) is the tool.

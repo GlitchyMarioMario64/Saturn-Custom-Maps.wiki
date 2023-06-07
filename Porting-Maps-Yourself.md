@@ -2,7 +2,7 @@
 
 Hey! you wanna port custom maps into Saturn? Well, you're on the right page!
 
-## _**NOTE: This guide assumes you have prior knowledge of Blender and Fast64 - if you're new to that sort of thing, I highly recommend [watching this YouTube playlist](https://youtube.com/playlist?list=PLQvIZAX4oV0nlvI9ht8BBzi2wHA-BdOjU) and familiarize yourself with the process. Also, Saturn wasn't made for Custom Maps so it might not work as well sometimes.**_
+# _**NOTE: This guide assumes you have prior knowledge of Blender and Fast64 - if you're new to that sort of thing, I highly recommend [watching this YouTube playlist](https://youtube.com/playlist?list=PLQvIZAX4oV0nlvI9ht8BBzi2wHA-BdOjU) and familiarize yourself with the process. Also, Saturn wasn't made for Custom Maps so it might not work as well sometimes.**_
 
 ### Requirements
 

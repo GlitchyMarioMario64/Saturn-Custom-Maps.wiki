@@ -95,12 +95,12 @@ In Visual Studio Code, navigate to **src/saturn/saturn.cpp** and open it. At the
 
 ![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/a246b49c-372d-4ce0-9fb4-9d8f6b6bf95a)
 
-Afterwords, you just need to compile it and the names should be changed!
+Afterwards, you just need to compile it and the names should be changed!
 
 ![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/3f803ddd-b186-40df-aabe-ebbc70633309)
 
 ### Porting Project64 Maps
 
-The original way I would get these maps into Saturn was by ripping them with VRML. But VRML rips models in a way that makes the collision crappy.
-But now I have discovered a new way to rip maps! It is Quad64 but when you select a level, it creates dump folders and in the "**Dump_AreaModel**" Folder there will be a .dae file which is the model of the level.
-[Here](https://drive.google.com/file/d/15dPBdiwoHaXvpPz9A-fkmvpPHdMnih5h/view) is the tool.
+I have discovered a new way to rip maps! It is [Quad64](https://drive.google.com/file/d/15dPBdiwoHaXvpPz9A-fkmvpPHdMnih5h/view) but when you select a level, it creates dump folders and in the **Dump_AreaModel** Folder there will be a .dae file which is the model of the level. _(Note that when you put the model on Blender it will not have the textures ready for you, so you will have to put them in yourself. There is thankfully a folder inside the **Dump_AreaModel** Folder that will have the textures from the level.)_
+
+Unfortunately, A lot of custom maps are usually in savestates, which means you would have no choice but to use [VRML](https://www.itsmods.com/forum/attachment.php?aid=1125) and [N64MappingTool](https://github.com/Moltard/N64MappingTool/releases/download/v2.0/N64MappingTool_v2_0.zip) as I did for all the maps. The thing with VRML is that it creates multiple of the same materials and transparent textures won't be ripped correctly so you have to make them transparent yourself.

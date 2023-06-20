@@ -30,13 +30,68 @@ Now all you gotta do is compile the custom repository and when you go to that le
 
 ### Objects
 
-To add objects like Doors and Trees, we are gonna have to do some coding.
+To make your custom map not just a model, you can add objects like Goombas and Doors to make your custom map feel like a level!
+
+Navigate to **Add** - **Empty** - and usually I choose the **Plain Axes**, but you could also use the **Cone** too.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/81c4485e-f2e5-4790-9868-c13d58ebf23d)
+
+Now go to the **Object Properties** Tab and change the **Object Type** to **Object**.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/be27fe7c-8d92-486a-acf8-fc215a5d8ce6)
+
+In Visual Studio Code, navigate to **include/model_ids.h** and open it. This is where all the Objects in SM64 will be. _(don't worry there's a bunch more than what the screenshot shows)_
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/c051a0e5-6790-4e03-b007-26615f92d75c)
+
+Copy the **MODEL_**"**OBJECT**" of whatever object you want to use.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/a4d9ed38-40ef-4133-bf3d-8fe2a3da0d6c)
+
+and paste it into the Model ID
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/0887dd67-55d9-4de7-a7b1-86cb4d74cfeb)
+
+Now we need to add the Behaviour of the Object. You can just click on **Search Behaviours** and search what you want your object to behave like.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/4a878e86-4d72-4af4-9b28-96c6483d639c)
+
+After you've done this, you can now export the level. **But don't compile yet!**
+
+Some levels, like Lethal Lava Land, don't have all of the objects we want, like Trees. So we have to add it ourselves.
+In Visual Studio Code, navigate to **levels/(level you are overwriting)/script.c** and open it.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/9dd958a6-8055-4e76-a864-71431cae0d72)
+
+Those **LOAD_MODEL_FROM_GEO(MODEL_**"**OBJECT**"**, **"**object**"**_geo)** stuff are all the objects that are in the level. Copy and paste one of them to a new line below the last one. Now go back to the model_ids.h file and copy and paste the **MODEL_**"**OBJECT**" and "**object**"**_geo** to where they should be and save the file.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/bf0e6cec-36d0-498b-a299-eb468450477f)
+
+Now you can compile it and have an object in your custom map!
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/8e7bf323-0bed-4708-b277-14162988aa37)
+
+Sometimes, you may end up with an error like this.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/8b23bdc5-2e30-43e1-8108-712bd35225cc)
+
+We can fix this by going to **levels/(level you are overwriting)/header.h**. Copy and paste one of the geo lines and replace the original geo name with the object's geo name and save the file.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/a3f4e9d5-9ab8-4eb5-8c72-2b500788e7bc)
+
+Now you shouldn't get the error anymore and your object should be there.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/49df2bb2-e45e-477a-b545-36ccd65f278d)
+
+### Warps
+
+...ima do this later :troll:
 
 ### Editing Level Names
 
 You can edit the level names so you don't have to memorize which level overwrites what map. This will also require some coding!
 
-In Visual Studio Code, navigate to **src/saturn/saturn.cpp** and open it. At the end of the file, there will be level names that we can edit! Change the "Level" name to whatever you want to call it and save it.
+In Visual Studio Code, navigate to **src/saturn/saturn.cpp** and open it. At the end of the file, there will be level names that we can edit! Change the "Level" name to whatever you want to call it and save the file.
 
 ![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/a246b49c-372d-4ce0-9fb4-9d8f6b6bf95a)
 

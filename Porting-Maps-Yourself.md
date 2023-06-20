@@ -6,7 +6,7 @@ Hey! you wanna port custom maps into Saturn? Well, you're on the right page!
 
 ### Requirements
 
-- [Blender](https://www.blender.org/) 3.0 or higher
+- [Blender](https://www.blender.org/) 3.2 or higher
 - [Fast64](https://github.com/Fast-64/fast64) V5 (Blender Plugin)
 - [Visual Studio Code](https://code.visualstudio.com/)
 

@@ -6,22 +6,22 @@ Hey! you wanna port custom maps into Saturn? Well, you're on the right page!
 
 ### Requirements
 
-- [Blender](https://www.blender.org/) 3.2 or higher
-- [Fast64](https://github.com/Fast-64/fast64) V5 (Blender Plugin)
+- [Blender](https://www.blender.org/) 3.2+ for V5 or 2.93 for V4 _(I'm adding V4 because I got better collision from one of my maps. However, the collision can still suck so I'm keeping both here)_
+- [Fast64](https://github.com/Fast-64/fast64) V5 or V4 (Blender Plugin)
 - [Visual Studio Code](https://code.visualstudio.com/)
 
 ### Basic Setup
 
-The first thing you will want to do is download this [SM64 Decomp Level blend](https://cdn.discordapp.com/attachments/1116035582460702813/1116056332651475044/SM64_level_template_by_someone2639_V5.blend) which sets up everything for you.
+The first thing you will want to do is download this [Decomp Level blend for V5](https://cdn.discordapp.com/attachments/1116035582460702813/1116056332651475044/SM64_level_template_by_someone2639_V5.blend) or this [Decomp Level blend for V4](https://cdn.discordapp.com/attachments/707669947907833926/1127275448116723773/Fast64_Template_2.9_by_someone2639_1.blend) which sets up everything for you.
 
 Once you're in the blend, you can get rid of the cube and add your map to the blend. _Make sure the map isn't too high poly (like 40,000+ faces/Paper Mario: Origami King's Toad Town Map) or else Blender will freeze when you try to export_! Hold shift on your map and drag it to the **Area 1** Object. This will make it so your level is actually in Saturn.
 
 ![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/108259e8-35fe-41b8-9f6a-81304a29ed1f)
 
 
-Now to export the map, navigate to **SM64** - **SM64 File Settings** and set up your **Decomp Folder** as your custom Saturn repository. Then lastly, set up the level you would like to overwrite and click **Export Level**. (**Don't overwrite Castle Grounds, Castle Inside, or Castle Courtyard! Saturn will crash!**)
+Now to export the map, navigate to **SM64** - **SM64 File Settings** and set up your **Decomp Folder** as your custom Saturn repository. Then lastly, set up the level you would like to overwrite and click **Export Level** and click **Export Collision**. (**Don't overwrite Castle Grounds, Castle Inside, or Castle Courtyard! Saturn will crash!**)
 
-![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/4d3af489-74ba-4fe7-a7a9-3cfebde3414f)
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/18564794-0452-438f-b16f-e108c1b0e629)
 
 Now all you gotta do is compile the custom repository and when you go to that level, your map should be there! (Make sure the custom build is closed whenever you need to compile)
 

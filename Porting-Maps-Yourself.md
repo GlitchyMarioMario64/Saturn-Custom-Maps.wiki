@@ -19,7 +19,7 @@ Once you're in the blend, you can get rid of the cube and add your map to the bl
 ![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/108259e8-35fe-41b8-9f6a-81304a29ed1f)
 
 
-Now to export the map, navigate to **SM64** - **SM64 File Settings** and set up your **Decomp Folder** as your custom Saturn repository. Then lastly, set up the level you would like to overwrite and click **Export Level** and click **Export Collision**. (**Don't overwrite Castle Grounds, Castle Inside, or Castle Courtyard! Saturn will crash!**)
+Now to export the map, navigate to **SM64** - **SM64 File Settings** and set up your **Decomp Folder** as your custom Saturn repository. Then lastly, set up the level you would like to overwrite and click **Export Level** and click **Export Collision**. (**Don't overwrite Castle Grounds, Castle Inside, Castle Courtyard, or any Bowser Fight Levels! Saturn will crash!**)
 
 ![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/18564794-0452-438f-b16f-e108c1b0e629)
 

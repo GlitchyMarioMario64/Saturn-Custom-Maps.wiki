@@ -6,7 +6,7 @@ Hey! you wanna port custom maps into Saturn? Well, you're on the right page!
 
 ### Requirements
 
-- [Blender](https://www.blender.org/) 3.2+ for V5 or 2.93 for V4 _(I'm adding V4 because I got better collision from one of my maps. However, the collision can still suck so I'm keeping both here)_
+- [Blender](https://www.blender.org/) 3.2+ for V5 or 2.93 for V4
 - [Fast64](https://github.com/Fast-64/fast64) V5 or V4 (Blender Plugin)
 - [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -85,7 +85,32 @@ Now you shouldn't get the error anymore and your object should be there.
 
 ### Warps
 
-...ima do this later :troll:
+This [video](https://youtu.be/BuCpjradzgc) explains warps very well. If you understood the video and are interested in fading, door, and instant warps, this other [video](https://youtu.be/10i_iZt_PuY) should help.
+
+### Collision
+
+For reasons I don't exactly know, there is a 90% chance that the collision in your maps will be bad. But thanks to sm64rise, I learned that you can _remake_ the collision so it's not as bad.
+
+To make this fast and easy, there should be 2 meshes _(if you have waterboxes you can keep them by themselves)_ that you export. The **Visual Mesh**, which is your map, and the **Collision Mesh**, which is your collision.
+
+If your visual mesh is complete, click on the mesh, navigate to **Object Properties**, and check **Ignore Collision**.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/2ab9bc8b-8d78-481e-bae6-5f243e16a4ce)
+
+Now all you have to do is create your collision mesh. I would prefer just using simple meshes and try to place/modify them exactly where and how the mesh is. (_make sure you create a material for it_)
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/c526b4c3-8276-4a74-9395-e520dc25659c)
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/e1d7ec98-8c99-424a-8c4e-d781035650a6)
+
+If your collision mesh is complete, click on the mesh, navigate to **Object Properties**, and check **Ignore Render**.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/b423dc1a-42d7-42e5-82f4-bbf88dea8040)
+
+Now after exporting and compiling (which doesn't actually take as long this time), you should have not 100% accurate collision, but good collision that you can hopefully work with.
+
+![image](https://github.com/GlitchyMarioMario64/Saturn-Custom-Maps/assets/107904394/effad91f-087f-4727-aca6-cfe448e67312)
+
+(it's been a while since he actually laid on something.)
 
 ### Editing Level Names
 
